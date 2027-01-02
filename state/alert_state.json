@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "tickers": {
     "AAPL": -1,
     "AMZN": -1,
@@ -16,11 +16,11 @@
     "PATH": -1,
     "OKLO": -2,
     "RDDT": -5,
-    "TROO": 14,
+    "TROO": 13,
     "CRWV": -8,
     "SNDK": -4,
     "DRAM": -1,
-    "IMSR": -7,
+    "IMSR": -8,
     "MRVL": -3,
     "FTNT": -1,
     "MP": 0,
